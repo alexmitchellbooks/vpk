@@ -16,8 +16,13 @@ button.play.on { background:#fff; outline:4px solid var(--ink); }
 button.play small { display:block; font-weight:400; font-size:.9rem; }
 .tests a { display:block; margin:0 0 10px; padding:16px; border:2px solid var(--line); border-radius:14px;
   color:var(--ink); text-decoration:none; font-size:1.2rem; font-weight:600; background:var(--soft); }
+.review { margin-top: 36px; padding: 16px; border: 2px solid var(--line); border-radius: 14px; }
+.review h2 { margin: 0 0 6px; border: 0; padding: 0; }
+.review p { margin: 0 0 12px; }
+.review a { display:block; padding:14px 16px; border-radius:14px; background:var(--ink); color:#fff;
+  text-align:center; text-decoration:none; font-size:1.1rem; font-weight:600; }
 footer { margin-top: 36px; font-size: .85rem; color:#444; border-top:1px solid #ccc; padding-top:12px; }
-</style></head><body><main><h1>Florida VPK Test Practice Workbook: audio</h1><p class='lead'>Choose the practice test you're working on. Each question is read aloud.</p><div class='tests'><a href='1/'>Practice Test 1</a><a href='2/'>Practice Test 2</a><a href='3/'>Practice Test 3</a></div><footer><p>The voice on this page is AI-generated. This page has no ads, sets no cookies and collects no data.</p><p>Not affiliated with or endorsed by the Florida Department of Education or Renaissance Learning. All questions are original practice questions.</p></footer></main><script>
+</style></head><body><main><h1>Florida VPK Test Practice Workbook: audio</h1><p class='lead'>Choose the practice test you're working on. Each question is read aloud.</p><div class='tests'><a href='1/'>Practice Test 1</a><a href='2/'>Practice Test 2</a><a href='3/'>Practice Test 3</a></div><section class='review'><h2>For parents</h2><p>Please share your honest opinion of this book on Amazon. It helps other Florida families choose.</p><a href='https://www.amazon.com/review/create-review?asin=B0HWKYP61R' target='_blank' rel='noopener noreferrer'>Write a review on Amazon</a></section><footer><p>The voice on this page is AI-generated. This page has no ads, sets no cookies and collects no data.</p><p>Not affiliated with or endorsed by the Florida Department of Education or Renaissance Learning. All questions are original practice questions.</p></footer></main><script>
 let current = null, currentBtn = null;
 document.querySelectorAll('button.play').forEach(btn => {
   btn.addEventListener('click', () => {
